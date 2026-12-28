@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <title>Progress Bar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="title">Progress Bar</h1>
+
+    <div class="percentage-row">
+      <span id="percentage" class="percentage">0.00%</span>
+      <span class="of-total">of 80 years</span>
+    </div>
+
+    <div
+      id="progress-track"
+      class="progress-track"
+      role="progressbar"
+      aria-label="Life progress out of 80 years"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    >
+      <div id="progress-fill" class="progress-fill"></div>
+    </div>
+
+    <p class="days-lived">
+      <span id="days-count">0</span> days lived
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
